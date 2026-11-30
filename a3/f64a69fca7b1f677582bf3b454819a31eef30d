@@ -1,0 +1,21 @@
+keyboards/keebio/bdn9/keymaps/agents/keymap.c
+  s_2603c16a4a168d::t_eec5cd77eb904f 1-112
+keyboards/keebio/bdn9/keymaps/agents/rules.mk
+  s_2603c16a4a168d::t_b8bc084b03cf12 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "a3f64a69fca7b1f677582bf3b454819a31eef30d",
+  "prompts": {},
+  "sessions": {
+    "s_2603c16a4a168d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_2603c16a4a168d",
+        "model": "unknown"
+      },
+      "human_author": "Andrew Kao <andrew.kao@vanta.com>"
+    }
+  }
+}
