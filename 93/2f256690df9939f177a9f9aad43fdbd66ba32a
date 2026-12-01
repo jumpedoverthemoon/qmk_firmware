@@ -1,0 +1,19 @@
+keyboards/keebio/bdn9/keymaps/agents/keymap.c
+  s_fe03db131d2f6b::t_20908f626a9ac9 28-29,34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "932f256690df9939f177a9f9aad43fdbd66ba32a",
+  "prompts": {},
+  "sessions": {
+    "s_fe03db131d2f6b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fe03db131d2f6b",
+        "model": "unknown"
+      },
+      "human_author": "Andrew Kao <andrew.kao@vanta.com>"
+    }
+  }
+}
