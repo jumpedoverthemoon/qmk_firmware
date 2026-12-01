@@ -25,13 +25,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
 static const rgb_t STATE_COLORS[] = {
     [STATE_OFF]       = {0, 0, 0},
-    [STATE_WORKING]   = {0, 128, 0},
-    [STATE_YOUR_MOVE] = {128, 48, 0},
+    [STATE_WORKING]   = {0, 0, 128},
+    [STATE_YOUR_MOVE] = {0, 128, 0},
     [STATE_NEEDS_YOU] = {128, 0, 0},
     [STATE_UNKNOWN]   = {96, 96, 96},
 };
 static const rgb_t CONTROL_COLOR = {16, 16, 16};
-static const rgb_t EVICT_COLOR   = {0, 0, 128};
+static const rgb_t EVICT_COLOR   = {128, 0, 128};
 
 static uint8_t  slot_states[SLOT_COUNT];
 static uint8_t  underglow_state;
